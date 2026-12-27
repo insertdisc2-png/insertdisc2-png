@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**insertdisc2-png/insertdisc2-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="1280" height="320" alt="GitHub acc banner" src="https://github.com/user-attachments/assets/4d806912-3ec6-41cc-a2a3-384c81e00d50" />
 
-Here are some ideas to get you started:
+# Just a normal living being.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![YouTube](https://img.shields.io/badge/YouTube-@Mi__Rai--q4n-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Mi_Rai-q4n)
+[![TikTok](https://img.shields.io/badge/TikTok-@mi__rai__1-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@mi_rai_1)
+[![Instagram](https://img.shields.io/badge/Instagram-@yuzuki__char-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yuzuki_char/)
+
+</div>
+
+---
+
+### About me
+
+Nothing special really, just a regular person doing my own thing and hanging around the internet.
+
+### What I usually do
+
+- Making whatever I feel like building or actually need — and if it happens to be useful for someone else too, that's a nice bonus.
