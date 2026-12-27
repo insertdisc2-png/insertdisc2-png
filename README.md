@@ -14,8 +14,8 @@
 
 ### About me
 
-Nothing special really, just a regular person doing my own thing and hanging around the internet.
+A guy who eats, shower, do something, and sleep.
 
 ### What I usually do
 
-- Making whatever I feel like building or actually need — and if it happens to be useful for someone else too, that's a nice bonus.
+- Making whatever I feel like building or actually need. If it happens to be useful for someone else too, that's a nice bonus.
